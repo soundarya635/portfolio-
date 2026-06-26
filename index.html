@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Soundarya G | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet"/>
+   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════
+       LOADER
+  ════════════════════════════════════════ -->
+  <div id="loader">
+    <div class="loader-content">
+      <div class="loader-orb"></div>
+      <div class="loader-text">
+        <span class="loader-name">Soundarya G</span>
+        <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+        <span class="loader-tag">Initializing Portfolio...</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════
+       CURSOR GLOW
+  ════════════════════════════════════════ -->
+  <div id="cursor-glow"></div>
+
+  <!-- ════════════════════════════════════════
+       PARTICLES CANVAS
+  ════════════════════════════════════════ -->
+  <canvas id="particles"></canvas>
+
+  <!-- ════════════════════════════════════════
+       NAVBAR
+  ════════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Soundarya G<span class="logo-bracket"> /&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════
+       HERO SECTION
+  ════════════════════════════════════════ -->
+  <section id="home" class="hero">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-content">
+      <!-- Orb -->
+      <div class="hero-orb-wrap">
+        <div class="hero-orb">
+          <div class="orb-inner">
+            <div class="orb-ring ring1"></div>
+            <div class="orb-ring ring2"></div>
+            <div class="orb-ring ring3"></div>
+            <div class="orb-core">
+  <img src="./assets/photo.jpg.jpeg" alt="Soundarya G" />
+</div>
+          </div>
+        </div>
+        <div class="orb-glow"></div>
+      </div>
+      <!-- Text -->
+      <div class="hero-text">
+        <h1 class="hero-name reveal-up" style="--d:.1s">Hi, I'm <span class="gradient-text">Soundarya G</span></h1>
+        <div class="hero-role reveal-up" style="--d:.2s">
+          <span class="role-prefix">I'm a </span>
+          <span id="typed-role" class="typed-text"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+        <p class="hero-sub reveal-up" style="--d:.3s">
+          Pre-final year Computer Science Engineering student passionate about software development,
+          backend engineering, cloud computing, and building scalable solutions.
+        </p>
+        <div class="hero-btns reveal-up" style="--d:.4s">
+          <a href="./assets/resume1.pdf" class="btn btn-primary" id="downloadBtn" download>
+            <span class="btn-icon">⬇</span> Download Resume
+          </a>
+          <a href="#projects" class="btn btn-secondary">
+            <span class="btn-icon">🚀</span> View Projects
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <span class="btn-icon">✉</span> Contact Me
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- Floating tech elements -->
+    <div class="float-el fe1">Java</div>
+    <div class="float-el fe2">AWS ☁</div>
+    <div class="float-el fe3">Spring Boot</div>
+    <div class="float-el fe4">{ REST }</div>
+    <div class="float-el fe5">SQL</div>
+    <div class="float-el fe6">Docker</div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-dot"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       ABOUT SECTION
+  ════════════════════════════════════════ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Who <span class="gradient-text">Am I?</span></h2>
+      </div>
+      <div class="about-grid">
+        <!-- Info card -->
+        <div class="about-card glass-card reveal-left">
+          <div class="about-avatar-wrap">
+            <div class="about-avatar">SG</div>
+            <div class="avatar-ring"></div>
+          </div>
+          <h3 class="about-name">Soundarya G</h3>
+          <p class="about-title">Backend Developer · Cloud Enthusiast</p>
+          <div class="about-info-list">
+            <div class="info-item">
+              <span class="info-icon">🎓</span>
+              <div>
+                <span class="info-label">Education</span>
+                <span class="info-val">B.E. CSE — Dr. N.G.P. Institute of Technology</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">📊</span>
+              <div>
+                <span class="info-label">CGPA</span>
+                <span class="info-val">8.48 / 10.0</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">📅</span>
+              <div>
+                <span class="info-label">Batch</span>
+                <span class="info-val">2023 – 2027</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">📍</span>
+              <div>
+                <span class="info-label">Location</span>
+                <span class="info-val">Coimbatore, Tamil Nadu</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">✉</span>
+              <div>
+                <span class="info-label">Email</span>
+                <span class="info-val">soundaryag635@gmail.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Description + stats -->
+        <div class="about-right reveal-right">
+          <p class="about-desc">
+            I am a passionate software developer with a strong foundation in <strong>Java, Spring Boot, REST APIs, and PostgreSQL</strong>.
+            Currently pursuing B.E. in Computer Science Engineering, I thrive at the intersection of backend engineering
+            and cloud computing. My AWS internship gave me hands-on experience deploying scalable cloud infrastructure,
+            and I've built projects ranging from AI-powered parking systems to full-stack food ordering platforms.
+          </p>
+          <p class="about-desc">
+            I have solved <strong>300+ problems on LeetCode</strong>, honing my data structures and algorithmic thinking.
+            I'm always eager to learn, build, and contribute to impactful software solutions.
+          </p>
+          <!-- Stat cards -->
+          <div class="stats-grid">
+            <div class="stat-card glass-card">
+              <div class="stat-num gradient-text">300+</div>
+              <div class="stat-label">LeetCode Problems</div>
+              <div class="stat-icon">💻</div>
+            </div>
+            <div class="stat-card glass-card">
+              <div class="stat-num gradient-text">3+</div>
+              <div class="stat-label">Projects Built</div>
+              <div class="stat-icon">🛠</div>
+            </div>
+            <div class="stat-card glass-card">
+              <div class="stat-num gradient-text">1</div>
+              <div class="stat-label">AWS Internship</div>
+              <div class="stat-icon">☁</div>
+            </div>
+            <div class="stat-card glass-card">
+              <div class="stat-num gradient-text">🏆</div>
+              <div class="stat-label">Hackathon Finalist</div>
+              <div class="stat-icon">🎯</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       SKILLS SECTION
+  ════════════════════════════════════════ -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Skills & <span class="gradient-text">Technologies</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-group glass-card reveal-up">
+          <div class="sg-header">
+            <span class="sg-icon">⚙️</span>
+            <span class="sg-title">Languages</span>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item"><span>Java</span><div class="sbar"><div class="sfill" data-w="85"></div></div></div>
+            <div class="skill-item"><span>SQL</span><div class="sbar"><div class="sfill" data-w="80"></div></div></div>
+            
+          </div>
+        </div>
+
+        <div class="skill-group glass-card reveal-up" style="--d:.1s">
+          <div class="sg-header">
+            <span class="sg-icon">🔧</span>
+            <span class="sg-title">Backend</span>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item"><span>Spring Boot</span><div class="sbar"><div class="sfill" data-w="80"></div></div></div>
+            <div class="skill-item"><span>REST APIs</span><div class="sbar"><div class="sfill" data-w="82"></div></div></div>
+            
+          </div>
+        </div>
+
+        <div class="skill-group glass-card reveal-up" style="--d:.2s">
+          <div class="sg-header">
+            <span class="sg-icon">🎨</span>
+            <span class="sg-title">Frontend</span>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item"><span>HTML / CSS</span><div class="sbar"><div class="sfill" data-w="80"></div></div></div>
+            <div class="skill-item"><span>JavaScript</span><div class="sbar"><div class="sfill" data-w="65"></div></div></div>
+            <div class="skill-item"><span>React (Basics)</span><div class="sbar"><div class="sfill" data-w="55"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group glass-card reveal-up" style="--d:.3s">
+          <div class="sg-header">
+            <span class="sg-icon">🗄️</span>
+            <span class="sg-title">Database</span>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item"><span>PostgreSQL</span><div class="sbar"><div class="sfill" data-w="80"></div></div></div>
+            
+          </div>
+        </div>
+
+        <div class="skill-group glass-card reveal-up" style="--d:.4s">
+          <div class="sg-header">
+            <span class="sg-icon">☁️</span>
+            <span class="sg-title">Cloud (AWS)</span>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item"><span>EC2 / S3</span><div class="sbar"><div class="sfill" data-w="82"></div></div></div>
+            <div class="skill-item"><span>RDS / Lambda</span><div class="sbar"><div class="sfill" data-w="75"></div></div></div>
+            <div class="skill-item"><span>CloudWatch</span><div class="sbar"><div class="sfill" data-w="70"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group glass-card reveal-up" style="--d:.5s">
+          <div class="sg-header">
+            <span class="sg-icon">🛠️</span>
+            <span class="sg-title">Tools</span>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item"><span>Git</span><div class="sbar"><div class="sfill" data-w="70"></div></div></div>
+            <div class="skill-item"><span>Postman</span><div class="sbar"><div class="sfill" data-w="78"></div></div></div>
+            <div class="skill-item"><span>IntelliJ / VS Code</span><div class="sbar"><div class="sfill" data-w="85"></div></div></div>
+          </div>
+        </div>
+
+      </div>
+      <!-- Tech badges -->
+      <div class="tech-badges reveal-up">
+        <span class="badge">Java</span><span class="badge">Spring Boot</span>
+        <span class="badge">PostgreSQL</span><span class="badge">AWS</span>
+        <span class="badge">REST API</span><span class="badge">Git</span><span class="badge">React</span>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       PROJECTS SECTION
+  ════════════════════════════════════════ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Things I've <span class="gradient-text">Built</span></h2>
+      </div>
+      <div class="projects-grid">
+ 
+        <!-- Project 1 -->
+        <div class="project-card glass-card reveal-up">
+          <div class="project-top">
+            <div class="project-icon-wrap">🅿️</div>
+            <span class="feat-badge">⭐ Top Project</span>
+          </div>
+          <h3 class="project-title">SlotGuard</h3>
+          <p class="project-subtitle">Smart Parking Assistance System</p>
+          <p class="project-desc">
+            Developed a smart parking management system using camera-based vehicle detection.
+            Implemented Automatic Number Plate Recognition (ANPR) using YOLOv8 and EasyOCR.
+            Built a web dashboard with admin and user modules to monitor parking slots in real-time.
+          </p>
+          <div class="project-tags">
+            <span class="ptag">Python</span><span class="ptag">Flask</span>
+            <span class="ptag">MongoDB</span><span class="ptag">YOLOv8</span>
+            <span class="ptag">EasyOCR</span><span class="ptag">JavaScript</span>
+          </div>
+          <div class="project-btns">
+            <a href="https://github.com/soundarya635" class="proj-btn proj-gh">GitHub</a>
+          </div>
+          <div class="card-glow-line"></div>
+        </div>
+ 
+        <!-- Project 2 -->
+        <div class="project-card glass-card reveal-up" style="--d:.15s">
+          <div class="project-top">
+            <div class="project-icon-wrap">🍔</div>
+          </div>
+          <h3 class="project-title">SnackSpot</h3>
+          <p class="project-subtitle">Food Ordering Web Application</p>
+          <p class="project-desc">
+            Built a full-stack food ordering platform with menu browsing and online order placement.
+            Developed REST APIs using Spring Boot integrated with a React frontend for seamless data exchange.
+            Implemented an admin dashboard to manage food items and application data.
+          </p>
+          <div class="project-tags">
+            <span class="ptag">Java</span><span class="ptag">Spring Boot</span>
+            <span class="ptag">PostgreSQL</span><span class="ptag">React</span>
+            <span class="ptag">REST API</span>
+          </div>
+          <div class="project-btns">
+            <a href="https://github.com/soundarya635/snackspot" class="proj-btn proj-gh">GitHub</a>
+          </div>
+          <div class="card-glow-line"></div>
+        </div>
+ 
+        <!-- Project 3 -->
+        <div class="project-card glass-card reveal-up" style="--d:.3s">
+          <div class="project-top">
+            <div class="project-icon-wrap">☁️</div>
+          </div>
+          <h3 class="project-title">AWS Static Website</h3>
+          <p class="project-subtitle">Cloud Deployment Project</p>
+          <p class="project-desc">
+            Hosted and deployed a production-ready static website using Amazon S3 for storage and object hosting.
+            Configured CloudFront CDN distribution for secure, low-latency global content delivery and public access.
+          </p>
+          <div class="project-tags">
+            <span class="ptag">AWS S3</span><span class="ptag">CloudFront</span>
+            <span class="ptag">HTML/CSS</span><span class="ptag">CDN</span>
+          </div>
+          <div class="card-glow-line"></div>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       EXPERIENCE SECTION
+  ════════════════════════════════════════ -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-line"></div>
+        <div class="timeline-item reveal-left">
+          <div class="tl-dot"></div>
+          <div class="tl-card glass-card">
+            <div class="tl-header">
+              <div class="tl-icon">☁️</div>
+              <div>
+                <h3 class="tl-company">App Innovation Technologies Pvt Ltd</h3>
+                <p class="tl-role">AWS Cloud Intern</p>
+                <p class="tl-date">📅 2025 &nbsp;·&nbsp; 📍 Coimbatore</p>
+              </div>
+            </div>
+            <ul class="tl-points">
+              <li>Configured and managed AWS services: EC2, S3, RDS, CloudWatch, Lambda, EFS, and EBS.</li>
+              <li>Deployed web applications on AWS EC2 instances using Apache and Nginx on Linux-based servers.</li>
+              <li>Implemented load balancing and auto-scaling to improve availability, scalability, and fault tolerance.</li>
+              <li>Set up MySQL and PostgreSQL databases via Amazon RDS with VPC and Security Group configuration.</li>
+              <li>Monitored cloud resources with CloudWatch and explored serverless computing via AWS Lambda.</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="badge">EC2</span><span class="badge">S3</span>
+              <span class="badge">RDS</span><span class="badge">Lambda</span>
+              <span class="badge">CloudWatch</span><span class="badge">VPC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       CERTIFICATIONS SECTION
+  ════════════════════════════════════════ -->
+  <section id="certifications" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Credentials & <span class="gradient-text">Achievements</span></h2>
+      </div>
+
+      <h3 class="subsec-title">🏅 Certifications</h3>
+      <div class="cert-grid">
+        <div class="cert-card glass-card reveal-up">
+          <div class="cert-icon">📡</div>
+          <div class="cert-body">
+            <h4 class="cert-name">NPTEL — Elite in Social Networks</h4>
+            <p class="cert-org">Indian Institute of Technology</p>
+            <span class="cert-year">2024</span>
+          </div>
+          <div class="cert-badge-corner">ELITE</div>
+        </div>
+        <div class="cert-card glass-card reveal-up" style="--d:.1s">
+          <div class="cert-icon">🐍</div>
+          <div class="cert-body">
+            <h4 class="cert-name">Basics of Python</h4>
+            <p class="cert-org">Infosys Springboard</p>
+            <span class="cert-year">2024</span>
+          </div>
+          <div class="cert-badge-corner">CERTIFIED</div>
+        </div>
+        <div class="cert-card glass-card reveal-up" style="--d:.2s">
+          <div class="cert-icon">☁️</div>
+          <div class="cert-body">
+            <h4 class="cert-name">NPTEL — Elite in Cloud Computing</h4>
+            <p class="cert-org">Indian Institute of Technology</p>
+            <span class="cert-year">2025</span>
+          </div>
+          <div class="cert-badge-corner">ELITE</div>
+        </div>
+      </div>
+
+      <h3 class="subsec-title" style="margin-top:3rem">🏆 Achievements & Participations</h3>
+      <div class="ach-grid">
+        <div class="ach-card glass-card reveal-up">
+          <div class="ach-icon">🏆</div>
+          <h4>ICT Hackathon</h4>
+          <p>Finalist</p>
+          <span class="ach-year">2025</span>
+        </div>
+        <div class="ach-card glass-card reveal-up" style="--d:.1s">
+          <div class="ach-icon">🎤</div>
+          <h4>Coimbatore's Got Talent</h4>
+          <p>Finalist</p>
+          <span class="ach-year">2024</span>
+        </div>
+        <div class="ach-card glass-card reveal-up" style="--d:.2s">
+          <div class="ach-icon">📄</div>
+          <h4>Paper Presentation</h4>
+          <p>IdeaSphere, Park College of Engineering</p>
+          <span class="ach-year">2024</span>
+        </div>
+        <div class="ach-card glass-card reveal-up" style="--d:.3s">
+          <div class="ach-icon">💡</div>
+          <h4>Coding Contest</h4>
+          <p>Yugam, Kumaraguru College of Technology</p>
+          <span class="ach-year">2024</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       CONTACT SECTION
+  ════════════════════════════════════════ -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="section-sub">Have an opportunity or want to collaborate? I'd love to hear from you.</p>
+      </div>
+      <div class="contact-grid">
+        <!-- Contact info -->
+        <div class="contact-info reveal-left">
+          <div class="ci-card glass-card">
+            <h3 class="ci-title">Let's Connect</h3>
+            <div class="ci-items">
+              <div class="ci-item">
+                <div class="ci-icon-wrap">📧</div>
+                <div>
+                  <span class="ci-label">Email</span>
+                  <a href="mailto:soundaryag635@gmail.com" class="ci-val">soundaryag635@gmail.com</a>
+                </div>
+              </div>
+              <div class="ci-item">
+                <div class="ci-icon-wrap">📍</div>
+                <div>
+                  <span class="ci-label">Location</span>
+                  <span class="ci-val">Coimbatore, Tamil Nadu</span>
+                </div>
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/soundarya-g-a36512291/" target="_blank" class="social-pill">
+                <span class="sp-label">LinkedIn</span>
+                <span class="sp-arrow">&#x2197;</span>
+              </a>
+              <a href="https://github.com/soundarya635" target="_blank" class="social-pill">
+                <span class="sp-label">GitHub</span>
+                <span class="sp-arrow">&#x2197;</span>
+              </a>
+              <a href="https://leetcode.com/u/Soundarya06/" target="_blank" class="social-pill">
+                <span class="sp-label">LeetCode</span>
+                <span class="sp-arrow">&#x2197;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- Contact form -->
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form glass-card" id="contactForm">
+            <div class="form-group">
+              <label class="form-label">Your Name</label>
+              <input type="text" name="from_name" class="form-input" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address</label>
+              <input type="email" name="from_email" class="form-input" placeholder="john@email.com" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Subject</label>
+              <input type="text" name="subject" class="form-input" placeholder="Job Opportunity / Collaboration" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Message</label>
+              <textarea name="message" class="form-input form-textarea" placeholder="Hi Soundarya..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message ✈</span>
+            </button>
+            <p class="form-note" id="formStatus"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer id="footer">
+    <div class="footer-glow"></div>
+    <div class="footer-content">
+      <div class="footer-logo">&lt;Soundarya G /&gt;</div>
+      <p class="footer-text">Designed & Developed by <span class="gradient-text">Soundarya G</span></p>
+      <p class="footer-sub">Backend Developer · Cloud Enthusiast · Problem Solver</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
